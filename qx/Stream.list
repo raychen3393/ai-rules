@@ -1,0 +1,63 @@
+# NAME: Stream Rules (YouTube / Twitch / TikTok)
+# Quantumult X 原生格式，由同名 YAML 转换，订阅时用 force-policy 指定策略，关闭 opt-parser
+
+# > YouTube
+host-suffix, youtube.com, Stream
+host-suffix, youtu.be, Stream
+host-suffix, ytimg.com, Stream
+host-suffix, googlevideo.com, Stream
+
+# > TikTok
+host-suffix, tiktok.com, Stream
+host-suffix, tiktokv.com, Stream
+host-suffix, tiktokv.us, Stream
+host-suffix, tiktokvapp.com, Stream
+host-suffix, tiktokw.us, Stream
+host-suffix, tiktokcdn.com, Stream
+host-suffix, tiktokcdn-us.com, Stream
+host-suffix, tiktokcdn-eu.com, Stream
+host-suffix, tiktokcdn-row.com, Stream
+host-suffix, tiktokrow-cdn.com, Stream
+host-suffix, tiktokd.net, Stream
+host-suffix, tiktokd.org, Stream
+host-suffix, tik-tokapi.com, Stream
+host-suffix, ttwstatic.com, Stream
+host-suffix, ttlivecdn.com, Stream
+host-suffix, byteoversea.com, Stream
+host-suffix, byteoversea.net, Stream
+host-suffix, bytefcdn-oversea.com, Stream
+host-suffix, byteintlapi.com, Stream
+host-suffix, ibytedtos.com, Stream
+host-suffix, ibyteimg.com, Stream
+host-suffix, ipstatp.com, Stream
+host-suffix, sgpstatp.com, Stream
+host-suffix, isnssdk.com, Stream
+host-suffix, muscdn.com, Stream
+host-suffix, musical.ly, Stream
+host-suffix, bytegecko-i18n.com, Stream
+host-suffix, ttwebview.com, Stream
+host-suffix, bytedapm.com, Stream
+host-keyword, tiktok, Stream
+
+# > Twitch
+host-suffix, twitch.tv, Stream
+host-suffix, twitchcdn.net, Stream
+host-suffix, twitchsvc.net, Stream
+host-suffix, twitchapps.com, Stream
+host-suffix, ext-twitch.tv, Stream
+host-suffix, jtvnw.net, Stream
+host-suffix, ttvnw.net, Stream
+host-suffix, twitch.a2z.com, Stream
+host-suffix, live-video.net, Stream
+ip-cidr, 103.53.48.0/23, Stream
+ip-cidr, 185.42.204.0/22, Stream
+ip-cidr, 192.108.239.0/24, Stream
+ip-cidr, 192.16.64.0/21, Stream
+ip-cidr, 199.9.248.0/21, Stream
+ip-cidr, 23.160.0.0/24, Stream
+ip-cidr, 45.113.128.0/22, Stream
+ip-cidr, 52.223.192.0/20, Stream
+ip-cidr, 52.223.208.0/21, Stream
+ip-cidr, 52.223.224.0/19, Stream
+ip-cidr, 99.181.64.0/18, Stream
+ip6-cidr, 2402:2a80::/32, Stream

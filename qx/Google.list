@@ -1,0 +1,32 @@
+# NAME: Google Rules
+# Quantumult X 原生格式，由同名 YAML 转换，订阅时用 force-policy 指定策略，关闭 opt-parser
+
+# 1. 核心与高频专属域名
+host-suffix, g.cn, Google
+host-suffix, google.com, Google
+host-suffix, gstatic.com, Google
+host-suffix, ggpht.com, Google
+host-suffix, googleapis.com, Google
+host-suffix, googleusercontent.com, Google
+host-suffix, gvt1.com, Google
+host-suffix, 1e100.net, Google
+
+# 2. 开发者、分发与 App/网页分析服务 (含 app-analytics-services 类域名)
+host-suffix, android.com, Google
+host-suffix, chrome.com, Google
+host-suffix, firebase.com, Google
+host-suffix, firebaseio.com, Google
+host-suffix, app-analytics-services.com, Google
+host-suffix, app-measurement.com, Google
+host-suffix, google-analytics.com, Google
+host-suffix, googletagmanager.com, Google
+host-suffix, doubleclick.net, Google
+host-suffix, urchin.com, Google
+host-suffix, googlefonts.com, Google
+host-suffix, angularjs.org, Google
+
+# 3. 谷歌官方 IP 规则段 (防止域名漏网或直连阻断)
+ip-cidr, 74.125.0.0/16, Google
+ip-cidr, 172.217.0.0/16, Google
+ip-cidr, 216.58.192.0/19, Google
+ip-cidr, 142.250.0.0/15, Google

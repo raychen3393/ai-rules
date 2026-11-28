@@ -1,0 +1,91 @@
+# NAME: AiChat Rules (ChatGPT / Claude / Gemini / Muse / Llama)
+# Quantumult X 原生格式，由同名 YAML 转换，订阅时用 force-policy 指定策略，关闭 opt-parser
+
+# > ChatGPT/OpenAI
+host-suffix, openai.com, AI
+host-suffix, chatgpt.com, AI
+host-suffix, chat.com, AI
+host-suffix, ai.com, AI
+host-suffix, sora.com, AI
+host-suffix, openai.org, AI
+host-suffix, chatgpt.site, AI
+host-suffix, crixet.com, AI
+host-suffix, oaistatic.com, AI
+host-suffix, oaistatsig.com, AI
+host-suffix, oaiusercontent.com, AI
+host-suffix, openai.com.cdn.cloudflare.net, AI
+host, openaiapi-site.azureedge.net, AI
+host, openaiassets.blob.core.windows.net, AI
+host, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net, AI
+host, openaicom.imgix.net, AI
+host, openaicomproductionae4b.blob.core.windows.net, AI
+host, production-openaicom-storage.azureedge.net, AI
+host-suffix, chatgpt.livekit.cloud, AI
+host-suffix, host.livekit.cloud, AI
+host-suffix, turn.livekit.cloud, AI
+host, openai-api.arkoselabs.com, AI
+host-suffix, client-api.arkoselabs.com, AI
+host-suffix, api.statsig.com, AI
+host-suffix, events.statsigapi.net, AI
+host-suffix, featuregates.org, AI
+host-suffix, intercom.io, AI
+host-suffix, intercomcdn.com, AI
+host, browser-intake-datadoghq.com, AI
+host, o33249.ingest.sentry.io, AI
+host, openai.qualtrics.com, AI
+host-keyword, openai, AI
+host-keyword, chatgpt, AI
+ip-cidr, 24.199.123.28/32, AI
+ip-cidr, 64.23.132.171/32, AI
+ip-cidr, 199.47.142.0/23, AI
+ip6-cidr, 2604:f20::/32, AI
+
+# > Anthropic/Claude
+host-suffix, anthropic.com, AI
+host-suffix, claude.ai, AI
+host-suffix, claude.com, AI
+host-suffix, claudeusercontent.com, AI
+
+# > Google Gemini & AI Studio
+host-suffix, aistudio.google.com, AI
+host-suffix, makersuite.google.com, AI
+host-suffix, generativeai.google, AI
+host-suffix, deepmind.com, AI
+host-suffix, deepmind.google, AI
+host-suffix, bard.google.com, AI
+host-suffix, gemini.google, AI
+host-suffix, gemini.google.com, AI
+host-suffix, notebooklm.google, AI
+host-suffix, notebooklm.google.com, AI
+host-suffix, generativelanguage.googleapis.com, AI
+host, ai.google.dev, AI
+
+# Antigravity 和 Gemini Code Assist 共用
+host, cloudcode-pa.googleapis.com, AI
+
+# Google Antigravity（VS Code 扩展）
+host, antigravity.google, AI
+host, daily-cloudcode-pa.googleapis.com, AI
+host, aicode.googleapis.com, AI
+host, aiplatform.googleapis.com, AI
+
+# Gemini Code Assist
+host, cloudaicompanion.googleapis.com, AI
+
+# > Meta AI / Muse / Llama
+host-suffix, meta.ai, AI
+host-suffix, muse.ai, AI
+host-suffix, muse.io, AI
+host-suffix, museai.com, AI
+host-suffix, llama.com, AI
+host-suffix, metaaivm.com, AI
+host-suffix, metaaiusercontent.com, AI
+host-suffix, ecto1usercontent.com, AI
+host, hatch.ecto1.ai, AI
+host, node.hatch.one, AI
+
+# > 可选：Meta AI 介绍页及 Llama 旧入口跳转
+host, ai.meta.com, AI
+host, developer.meta.com, AI
+host, llama.meta.com, AI
+host, llama.developer.meta.com, AI
