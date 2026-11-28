@@ -1,139 +1,92 @@
-# NAME: AiChat Rules (ChatGPT / Claude / Muse)
+# NAME: AiChat Rules (ChatGPT / Claude / Gemini / Muse / Llama)
 
 payload:
 
-# > ChatGPT/OpenAI
-
- - DOMAIN-SUFFIX,openai.com
-
- - DOMAIN-SUFFIX,chatgpt.com
-
- - DOMAIN-SUFFIX,chat.com
-
- - DOMAIN-SUFFIX,ai.com
-
- - DOMAIN-SUFFIX,sora.com
-
- - DOMAIN-SUFFIX,openai.org
-
- - DOMAIN-SUFFIX,chatgpt.site
-
- - DOMAIN-SUFFIX,crixet.com
-
- - DOMAIN-SUFFIX,oaistatic.com
-
- - DOMAIN-SUFFIX,oaistatsig.com
-
- - DOMAIN-SUFFIX,oaiusercontent.com
-
- - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
-
- - DOMAIN,openaiapi-site.azureedge.net
-
- - DOMAIN,openaiassets.blob.core.windows.net
-
- - DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-
- - DOMAIN,openaicom.imgix.net
-
- - DOMAIN,openaicomproductionae4b.blob.core.windows.net
-
- - DOMAIN,production-openaicom-storage.azureedge.net
-
- - DOMAIN-SUFFIX,chatgpt.livekit.cloud
-
- - DOMAIN-SUFFIX,host.livekit.cloud
-
- - DOMAIN-SUFFIX,turn.livekit.cloud
-
- - DOMAIN,openai-api.arkoselabs.com
-
- - DOMAIN-SUFFIX,client-api.arkoselabs.com
-
- - DOMAIN-SUFFIX,api.statsig.com
-
- - DOMAIN-SUFFIX,events.statsigapi.net
-
- - DOMAIN-SUFFIX,featuregates.org
-
- - DOMAIN-SUFFIX,intercom.io
-
- - DOMAIN-SUFFIX,intercomcdn.com
-
- - DOMAIN,browser-intake-datadoghq.com
-
- - DOMAIN,o33249.ingest.sentry.io
-
- - DOMAIN,openai.qualtrics.com
-
- - DOMAIN-KEYWORD,openai
-
- - DOMAIN-KEYWORD,chatgpt
-
- - IP-CIDR,24.199.123.28/32,no-resolve
-
- - IP-CIDR,64.23.132.171/32,no-resolve
-
- - IP-CIDR,199.47.142.0/23,no-resolve
-
- - IP-CIDR6,2604:f20::/32,no-resolve
-
-# > Anthropic/Claude
-
- - DOMAIN-SUFFIX,anthropic.com
-
- - DOMAIN-SUFFIX,claude.ai
-
- - DOMAIN-SUFFIX,claude.com
-
- - DOMAIN-SUFFIX,claudeusercontent.com
-
-# > Muse / Meta AI / Meta Apps
-
- - DOMAIN-SUFFIX,muse.ai
-
- - DOMAIN-SUFFIX,museai.com
-
- - DOMAIN-SUFFIX,meta.ai
-
- - DOMAIN-SUFFIX,meta.com
-
- - DOMAIN-SUFFIX,atmeta.com
-
- - DOMAIN-SUFFIX,metaaivm.com
-
- - DOMAIN-SUFFIX,metaaiusercontent.com
-
- - DOMAIN-SUFFIX,ecto1usercontent.com
-
- - DOMAIN,hatch.ecto1.ai
-
- - DOMAIN,node.hatch.one
-
- - DOMAIN,meta.privacy-gateway.cloudflare.com
-
- - DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
-
- - DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
-
- - DOMAIN,meta-ohttp-config-prod.fastly-edge.com
-
- - DOMAIN-SUFFIX,facebook.com
-
- - DOMAIN-SUFFIX,facebook.net
-
- - DOMAIN-SUFFIX,fbcdn.net
-
- - DOMAIN-SUFFIX,fbsbx.com
-
- - DOMAIN-SUFFIX,fb.com
-
- - DOMAIN-SUFFIX,fbpigeon.com
-
- - DOMAIN-SUFFIX,whatsapp.com
-
- - DOMAIN-SUFFIX,whatsapp.net
-
- - DOMAIN-SUFFIX,instagram.com
-
- - DOMAIN-SUFFIX,cdninstagram.com
+  # > ChatGPT/OpenAI
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,chat.com
+  - DOMAIN-SUFFIX,ai.com
+  - DOMAIN-SUFFIX,sora.com
+  - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,chatgpt.site
+  - DOMAIN-SUFFIX,crixet.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaistatsig.com
+  - DOMAIN-SUFFIX,oaiusercontent.com
+  - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
+  - DOMAIN,openaiapi-site.azureedge.net
+  - DOMAIN,openaiassets.blob.core.windows.net
+  - DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+  - DOMAIN,openaicom.imgix.net
+  - DOMAIN,openaicomproductionae4b.blob.core.windows.net
+  - DOMAIN,production-openaicom-storage.azureedge.net
+  - DOMAIN-SUFFIX,chatgpt.livekit.cloud
+  - DOMAIN-SUFFIX,host.livekit.cloud
+  - DOMAIN-SUFFIX,turn.livekit.cloud
+  - DOMAIN,openai-api.arkoselabs.com
+  - DOMAIN-SUFFIX,client-api.arkoselabs.com
+  - DOMAIN-SUFFIX,api.statsig.com
+  - DOMAIN-SUFFIX,events.statsigapi.net
+  - DOMAIN-SUFFIX,featuregates.org
+  - DOMAIN-SUFFIX,intercom.io
+  - DOMAIN-SUFFIX,intercomcdn.com
+  - DOMAIN,browser-intake-datadoghq.com
+  - DOMAIN,o33249.ingest.sentry.io
+  - DOMAIN,openai.qualtrics.com
+  - DOMAIN-KEYWORD,openai
+  - DOMAIN-KEYWORD,chatgpt
+  - IP-CIDR,24.199.123.28/32,no-resolve
+  - IP-CIDR,64.23.132.171/32,no-resolve
+  - IP-CIDR,199.47.142.0/23,no-resolve
+  - IP-CIDR6,2604:f20::/32,no-resolve
+
+  # > Anthropic/Claude
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,claudeusercontent.com
+
+  # > Google Gemini & AI Studio
+  - DOMAIN-SUFFIX,aistudio.google.com
+  - DOMAIN-SUFFIX,makersuite.google.com
+  - DOMAIN-SUFFIX,generativeai.google
+  - DOMAIN-SUFFIX,deepmind.com
+  - DOMAIN-SUFFIX,deepmind.google
+  - DOMAIN-SUFFIX,bard.google.com
+  - DOMAIN-SUFFIX,gemini.google
+  - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN-SUFFIX,notebooklm.google
+  - DOMAIN-SUFFIX,notebooklm.google.com
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com
+  - DOMAIN,ai.google.dev
+
+  # Antigravity 和 Gemini Code Assist 共用
+  - DOMAIN,cloudcode-pa.googleapis.com
+
+  # Google Antigravity（VS Code 扩展）
+  - DOMAIN,antigravity.google
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
+  - DOMAIN,aicode.googleapis.com
+  - DOMAIN,aiplatform.googleapis.com
+
+  # Gemini Code Assist
+  - DOMAIN,cloudaicompanion.googleapis.com
+
+  # > Meta AI / Muse / Llama
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,muse.io
+  - DOMAIN-SUFFIX,museai.com
+  - DOMAIN-SUFFIX,llama.com
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,ecto1usercontent.com
+  - DOMAIN,hatch.ecto1.ai
+  - DOMAIN,node.hatch.one
+
+  # > 可选：Meta AI 介绍页及 Llama 旧入口跳转
+  - DOMAIN,ai.meta.com
+  - DOMAIN,developer.meta.com
+  - DOMAIN,llama.meta.com
+  - DOMAIN,llama.developer.meta.com
