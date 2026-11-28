@@ -35,6 +35,9 @@ payload:
   - DOMAIN-SUFFIX,isnssdk.com
   - DOMAIN-SUFFIX,muscdn.com
   - DOMAIN-SUFFIX,musical.ly
+  - DOMAIN-SUFFIX,bytegecko-i18n.com
+  - DOMAIN-SUFFIX,ttwebview.com
+  - DOMAIN-SUFFIX,bytedapm.com
   - DOMAIN-KEYWORD,tiktok
 
   # > Twitch
@@ -47,3 +50,15 @@ payload:
   - DOMAIN-SUFFIX,ttvnw.net
   - DOMAIN-SUFFIX,twitch.a2z.com
   - DOMAIN-SUFFIX,live-video.net
+  - IP-CIDR,103.53.48.0/23,no-resolve
+  - IP-CIDR,185.42.204.0/22,no-resolve
+  - IP-CIDR,192.108.239.0/24,no-resolve
+  - IP-CIDR,192.16.64.0/21,no-resolve
+  - IP-CIDR,199.9.248.0/21,no-resolve
+  - IP-CIDR,23.160.0.0/24,no-resolve
+  - IP-CIDR,45.113.128.0/22,no-resolve
+  - IP-CIDR,52.223.192.0/20,no-resolve
+  - IP-CIDR,52.223.208.0/21,no-resolve
+  - IP-CIDR,52.223.224.0/19,no-resolve
+  - IP-CIDR,99.181.64.0/18,no-resolve
+  - IP-CIDR6,2402:2a80::/32,no-resolve
