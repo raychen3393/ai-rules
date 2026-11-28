@@ -11,13 +11,7 @@ payload:
   - DOMAIN-SUFFIX,gvt1.com
   - DOMAIN-SUFFIX,1e100.net
 
-  # 2. 视频与流媒体 (YouTube) - 保持注释
-  #- DOMAIN-SUFFIX,youtube.com
-  #- DOMAIN-SUFFIX,youtu.be
-  #- DOMAIN-SUFFIX,ytimg.com
-  #- DOMAIN-SUFFIX,googlevideo.com
-
-  # 3. 开发者、分发与 App/网页分析服务 (含 app-analytics-services 类域名)
+  # 2. 开发者、分发与 App/网页分析服务 (含 app-analytics-services 类域名)
   - DOMAIN-SUFFIX,android.com
   - DOMAIN-SUFFIX,chrome.com
   - DOMAIN-SUFFIX,firebase.com
@@ -31,7 +25,7 @@ payload:
   - DOMAIN-SUFFIX,googlefonts.com
   - DOMAIN-SUFFIX,angularjs.org
 
-  # 4. 谷歌官方 IP 规则段 (防止域名漏网或直连阻断)
+  # 3. 谷歌官方 IP 规则段 (防止域名漏网或直连阻断)
   - IP-CIDR,74.125.0.0/16,no-resolve
   - IP-CIDR,172.217.0.0/16,no-resolve
   - IP-CIDR,216.58.192.0/19,no-resolve
