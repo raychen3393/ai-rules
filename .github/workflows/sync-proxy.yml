@@ -1,0 +1,37 @@
+name: Sync Proxy.list (QX)
+
+# 每天从 ConnersHua/RuleGo 拉取最新的 Proxy.list（全球加速），
+# 转成 Quantumult X 格式写入 qx/Proxy.list。内容没变就不提交。
+on:
+  schedule:
+    - cron: "17 20 * * *"   # UTC 20:17 = 台北时间 04:17
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download upstream
+        run: |
+          curl -fsSL --retry 3 \
+            https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list \
+            -o /tmp/Proxy.list
+
+      - name: Convert to QX
+        run: python3 scripts/surge2qx.py /tmp/Proxy.list qx/Proxy.list Proxy 300
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- qx/Proxy.list; then
+            echo "No changes"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add qx/Proxy.list
+          git commit -m "qx/Proxy.list: sync from ConnersHua/RuleGo"
+          git push
