@@ -60,6 +60,10 @@ host-suffix, notebooklm.google.com, AI
 host-suffix, generativelanguage.googleapis.com, AI
 host, ai.google.dev, AI
 
+# Gemini 后台接口（不加会被 Google 规则的 googleapis.com / google.com 接走）
+host, robinfrontend-pa.googleapis.com, AI
+host, geminiweb-pa.clients6.google.com, AI
+
 # Antigravity 和 Gemini Code Assist 共用
 host, cloudcode-pa.googleapis.com, AI
 
