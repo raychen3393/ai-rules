@@ -64,6 +64,10 @@ host, ai.google.dev, AI
 host, robinfrontend-pa.googleapis.com, AI
 host, geminiweb-pa.clients6.google.com, AI
 
+# Gemini 发消息前要刷新登录凭证，这两个走不通会报 -1200
+host, oauth2.googleapis.com, AI
+host, oauthaccountmanager.googleapis.com, AI
+
 # Antigravity 和 Gemini Code Assist 共用
 host, cloudcode-pa.googleapis.com, AI
 

@@ -65,6 +65,10 @@ payload:
   - DOMAIN,robinfrontend-pa.googleapis.com
   - DOMAIN,geminiweb-pa.clients6.google.com
 
+  # Gemini 发消息前要刷新登录凭证，这两个走不通会报 -1200
+  - DOMAIN,oauth2.googleapis.com
+  - DOMAIN,oauthaccountmanager.googleapis.com
+
   # Antigravity 和 Gemini Code Assist 共用
   - DOMAIN,cloudcode-pa.googleapis.com
 
